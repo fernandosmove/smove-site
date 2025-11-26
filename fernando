@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S-MOVE 6.0</title>
+  <style>
+    :root {
+      --primary: #e63946;
+      --secondary: #1d3557;
+      --light: #f1faee;
+      --dark: #333;
+    }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      background: var(--light);
+      color: var(--dark);
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+    }
+    nav {
+      background: var(--secondary);
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: var(--primary);
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: var(--secondary);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+    footer {
+      background: var(--secondary);
+      color: #fff;
+      text-align: center;
+      padding: 30px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>S-MOVE 6.0</h1>
+  <p>🚀 Revolucionando a mobilidade urbana com marketing de rede</p>
+</header>
+
+<nav>
+  <a href="#missao">Missão</a>
+  <a href="#modelo">Modelo</a>
+  <a href="#comissoes">Comissões</a>
+  <a href="#carreira">Carreira</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section id="missao">
+  <h2>Missão & Propósito</h2>
+  <div class="card-grid">
+    <div class="card">
+      <h3>🌍 Missão</h3>
+      <p>Revolucionar a mobilidade urbana por meio da tecnologia e do empreendedorismo.</p>
+    </div>
+    <div class="card">
+      <h3>🎯 Propósito</h3>
+      <p>Empoderar pessoas a conquistarem liberdade financeira através da mobilidade compartilhada.</p>
+    </div>
+  </div>
+</section>
+
+<section id="modelo">
+  <h2>Nosso Modelo Inovador</h2>
+  <p>Na S-MOVE, passageiros e motoristas são automaticamente afiliados, transformando o uso diário em ganhos e expansão da rede.</p>
+  <div class="card-grid">
+    <div class="card"><h3>👥 Passageiro Afiliado</h3><p>Indica novos usuários e ganha comissões por corridas.</p></div>
+    <div class="card"><h3>🚗 Motorista Afiliado</h3><p>Recebe pelas corridas da sua rede e aumenta ganhos.</p></div>
+  </div>
+</section>
+
+<section id="comissoes">
+  <h2>💰 Como Funcionam as Comissões</h2>
+  <p>Taxa de serviço: 18% por corrida. 40% dessa taxa retorna para a rede em até 7 níveis.</p>
+  <table>
+    <tr><th>Nível</th><th>Percentual</th><th>Ganhos</th></tr>
+    <tr><td>1</td><td>33,33%</td><td>R$ 240,00</td></tr>
+    <tr><td>2</td><td>25,00%</td><td>R$ 180,00</td></tr>
+    <tr><td>3</td><td>16,67%</td><td>R$ 120,00</td></tr>
+    <tr><td>4</td><td>8,33%</td><td>R$ 60,00</td></tr>
+    <tr><td>5</td><td>4,17%</td><td>R$ 30,00</td></tr>
+    <tr><td>6</td><td>4,17%</td><td>R$ 30,00</td></tr>
+    <tr><td>7</td><td>8,33%</td><td>R$ 60,00</td></tr>
+    <tr><td>Total</td><td>100%</td><td>R$ 720,00</td></tr>
+  </table>
+</section>
+
+<section id="carreira">
+  <h2>📈 Plano de Carreira</h2>
+  <div class="card-grid">
+    <div class="card"><h3>🥉 Bronze</h3><p>2.000 pontos – R$720,00</p></div>
+    <div class="card"><h3>🥈 Prata</h3><p>5.000 pontos – R$1.800,00</p></div>
+    <div class="card"><h3>🥇 Ouro</h3><p>10.000 pontos – R$3.600,00</p></div>
+    <div class="card"><h3>💎 Diamante</h3><p>35.000 pontos – R$12.600,00</p></div>
+    <div class="card"><h3>✨ Duplo Diamante</h3><p>100.000 pontos – R$36.000,00</p></div>
+    <div class="card"><h3>🚘 Triplo Diamante</h3><p>200.000 pontos – R$72.000,00</p></div>
+    <div class="card"><h3>🏠 Imperial</h3><p>1.000.000 pontos – R$360.000,00</p></div>
+  </div>
+</section>
+
+<footer id="contato">
+  <p>SUA JORNADA PARA O SUCESSO COMEÇA AQUI!</p>
+  <p>📱 @smoveoficial | 🌐 www.smovemobilidade.com.br</p>
+</footer>
+
+</body>
+</html>
